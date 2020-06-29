@@ -6,4 +6,6 @@
 
  [Basic Usage](Basic-Usage)
 
+ [Release Notes](Release-Notes)
+
   
