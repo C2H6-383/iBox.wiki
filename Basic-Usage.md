@@ -1,1 +1,43 @@
-# Under Construction
+After installing the library, you now can learn how to use it.
+
+# Object Creation
+
+- After including the script in your page, you can create an iBox object like every other JavaScript class:
+```javascript
+var MyiBoxObject = new ibox();
+```
+- you can use the *MyiBoxObject* to modify the modal with the following functions
+
+# Functions
+
+every function can be called like this:
+```javascript
+MyiBoxObject.function_name(optional, parameters);
+```
+
+| name | parameters | description |
+| ------------ | ------------ | ------------ |
+| create | -- | (re)creates the DOM structure |
+| remove | -- | removes the DOM structure |
+| close | -- | closes the iBox (alias of `display(false)`) |
+| hide | -- | alias of `close()`  |
+| allow_close | bool **state** - if closing should be allowed | controls if the iBox can be closed (by the user and the internal functions) |
+| open | -- | opens the iBox (alias of `display(true)`) |
+| show | -- | alias of `open()` |
+| display | bool **state** - if the iBox should be opened or closed | opens/shows or closes/hides the iBox |
+| event_add | string **event_name** - the event name on which the callback should be executed<br>function **callback** - the function which should get executed when the event is fired | listens for a custom iBox event, executes the callback function if event is fired |
+| content_set | string **text** - the content which gets inserted | inserts the text into the iBox body |
+| content_append |  string **text** - the content which gets appended | appends text on the iBox body |
+| content_get | -- | returns the current body content as a string |
+|  content_clear | -- | removes all content from the iBox body |
+| content_display | bool **state** - whether the content should be shown or hidden | hides or shows the content and the loading bar (if content is hidden, loading bar is shown) |
+| content_show | -- | hides the loading bar and showes the content (alias for `content_display(true)`) |
+| content_hide | -- | shows the loading bar and hides the content (alias for `content_display(false)`) |
+| content_asnyc_set | string **url** - the url where the content should be fetched from | hides the content, fetches text from the url, displays the content |
+| content_async_append | string **url** - the url where the content should be fetched from | hides the content, fetches text from the url, appends the content |
+| get_instance | string **id** - the id from the iBox DOM (can be found in the data-id attribute of the iBox frame) | returns an iBox instance (like *MyiBoxObject*) when an ID is given, the DOM has to be created beforehand |
+| get_dom | -- | returns the iBox DOM of this specific iBox |
+
+# Custom Events
+
+#### Under Construction
