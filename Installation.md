@@ -1,5 +1,3 @@
-# Install iBox
-
 Before using iBox, you should install or include the library in your website project. There are many ways for doing this, but I tried to explain 3 of them in the following.
 
 ## With NPM
