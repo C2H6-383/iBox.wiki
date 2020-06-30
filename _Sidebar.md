@@ -12,6 +12,6 @@
 
  [Change Log](Change-Log)
 
- [Migration From Version 2.x](Migration-from-Version-2.x)
+ [Migration From Version 2.x / 1.x](Migration-from-Version-2.x-or-1.x)
 
   
