@@ -18,7 +18,7 @@ MyiBoxObject.function_name(optional, parameters);
 | name | parameters | description |
 | ------------ | ------------ | ------------ |
 | create | -- | (re)creates the DOM structure |
-| remove | -- | removes the DOM structure |
+| remove | -- | removes the DOM structure. All attached events get removed too! |
 | close | -- | closes the iBox (alias of `display(false)`) |
 | hide | -- | alias of `close()`  |
 | allow_close | bool **state** - if closing should be allowed | controls if the iBox can be closed (by the user and the internal functions) |
@@ -40,12 +40,10 @@ MyiBoxObject.function_name(optional, parameters);
 
 # Custom Events
 
-#### Under Construction - the events are getting fired in iBox Version >3.1.0
-
 The following events get fired in the lifetime of the iBox modal:
 * **open** - when the iBox starts to open
 * **close** - when the iBox starts to close
 * **content_asnyc_loading** - before async content starts to get fetched
 * **content_asnyc_loaded** - after async content got inserted into the iBox body
 * **destroy** - before the iBox DOM gets removed
-* **create** - before the iBox DOM gets created 
+* **created** - after the iBox DOM is created 
