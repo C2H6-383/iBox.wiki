@@ -43,8 +43,8 @@ MyiBoxObject.function_name(optional, parameters);
 #### Under Construction - the events are getting fired in iBox Version >3.1.0
 
 The following events get fired in the lifetime of the iBox modal:
-* **close** - when the iBox starts to open
-* **open** - when the iBox starts to close
+* **open** - when the iBox starts to open
+* **close** - when the iBox starts to close
 * **content_asnyc_loading** - before async content starts to get fetched
 * **content_asnyc_loaded** - after async content got inserted into the iBox body
 * **destroy** - before the iBox DOM gets removed
