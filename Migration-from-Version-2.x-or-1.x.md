@@ -14,3 +14,15 @@ The following functions got removed or renamed:
 * **event_listener_custom_remove** has been removed, because it did not work very well
 
 * **closeLink**, **closeIt** and **closeEvent** have been removed or merged into *close()*
+
+The following custom events got removed or renamed:
+
+* **onclosing** and **onclosed** got renamed and merged to *close*, because the close transition is now managed via CSS transitions and can not be monitored so easily
+
+* **onopening** and **onopened** got renamed and merged to *open*, because the open transition is now managed via CSS transitions and can not be monitored so easily
+
+* **onasynccontentloading** got renamed to *content_asnyc_loading*
+
+* **onasynccontentloaded** got renamed to *content_async_loaded*
+
+* *destroy* and *create* events got added
