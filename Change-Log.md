@@ -1,4 +1,4 @@
-# Release Notes
+# Change Log
 **1.0**
 - added general functions like open, close, set content...
 
