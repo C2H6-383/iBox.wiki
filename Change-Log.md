@@ -33,3 +33,6 @@
 
 **3.2.1**
 - fixed problem with initial content visibility
+
+**3.2.2**
+- added script execution to content
