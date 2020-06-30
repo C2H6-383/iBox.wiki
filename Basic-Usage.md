@@ -47,3 +47,6 @@ The following events get fired in the lifetime of the iBox modal:
 * **content_asnyc_loaded** - after async content got inserted into the iBox body
 * **destroy** - before the iBox DOM gets removed
 * **created** - after the iBox DOM is created 
+* **content_show** - before content gets shown
+* **content_hide** - before content gets hidden
+* **close_failed** - when closing is disabled and user or library tries to close the modal
