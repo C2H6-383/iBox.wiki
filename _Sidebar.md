@@ -2,10 +2,14 @@
 
  [Home](Home)
 
+## The Basics
+
  [Installation](Installation)
 
  [Basic Usage](Basic-Usage)
 
- [Release Notes](Release-Notes)
+## Versions and Upgrade
+
+ [Change Log](Change-Log)
 
   
