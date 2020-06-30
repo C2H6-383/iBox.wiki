@@ -30,3 +30,6 @@
 **3.2.0**
 - events working
 - other small fixes
+
+**3.2.1**
+- fixed problem with initial content visibility
