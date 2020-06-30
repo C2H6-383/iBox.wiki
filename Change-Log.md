@@ -26,3 +26,7 @@
 
 **3.0.1**
 - general fixes
+
+**3.2.0**
+- events working
+- other small fixes
