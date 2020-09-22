@@ -36,3 +36,6 @@
 
 **3.2.2**
 - added script execution to content
+
+**3.2.3**
+- fixed security alerts
