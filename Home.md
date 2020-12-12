@@ -2,5 +2,5 @@
 
 Here you can learn how to use the iBox library.
 
-Please choose on the right sidebar, wich section you want to read.
+Please choose the section you want to read on the right sidebar.
 
