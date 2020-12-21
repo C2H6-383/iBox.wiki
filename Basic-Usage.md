@@ -25,7 +25,7 @@ MyiBoxObject.function_name(optional, parameters);
 | open | -- | opens the iBox (alias of `display(true)`) |
 | show | -- | alias of `open()` |
 | display | bool **state** - if the iBox should be opened or closed | opens/shows or closes/hides the iBox |
-| event_add | string **event_name** - the event name on which the callback should be executed<br>function **callback** - the function which should get executed when the event is fired. As the first parameter, the event object is passed, property `target` is the ibox instance. | listens for a custom iBox event, executes the callback function if event is fired |
+| event_add | string **event_name** - the event name on which the callback should be executed<br>function **callback** - the function which should get executed when the event is fired. As the first parameter, the event object is passed, property `detail` is the ibox instance. | listens for a custom iBox event, executes the callback function if event is fired |
 | content_set | string **text** - the content which gets inserted | inserts the text into the iBox body, <script> tags get executed on insertion |
 | content_append |  string **text** - the content which gets appended | appends text on the iBox body, <script> tags get executed on insertion |
 | content_get | -- | returns the current body content as a string |
