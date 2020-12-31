@@ -50,3 +50,7 @@ The following events get fired in the lifetime of the iBox modal:
 * **content_show** - before content gets shown
 * **content_hide** - before content gets hidden
 * **close_failed** - when closing is disabled and user or library tries to close the modal
+
+# Additional Information
+
+- If the first content child has the class `ibox-head-img`, it will be styled as a full-width head banner.
